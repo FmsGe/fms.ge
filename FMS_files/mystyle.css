@@ -1,0 +1,75 @@
+.firagotitle {
+		font-family: 'Firago'!important;
+		-moz-font-feature-settings: 'case' !important;
+		-webkit-font-feature-settings: 'case' !important;
+		font-feature-settings: 'case' on;
+        src: url('assets/fonts/FiraGO-Regular.woff'); 
+	}
+
+   .firagostyle{
+        font-family: 'Firago' !important;
+    }
+	body {
+        font-family: 'Firago' !important;
+	}
+	
+	p, li, li a, a {
+		font-size:15px;
+        font-family: 'Firago' !important;
+		text-align: justify;
+		text-align:left!important;
+		
+	}
+	
+	
+	.noto {
+		font-family: 'Noto Sans Georgian Cond Semi', 'Noto Sans Cond Semi' !important;
+	}
+	
+	.upper {
+		font-family: 'Noto Sans Georgian Cond Semi Bold', 'Noto Sans Cond Semi Bold' !important;
+		   font-feature-settings: 'case' on;
+		text-transform:uppercase;
+	}
+	
+	.lang {
+		padding:10px 0 0 0 !important;
+	}
+	
+	.main-menu .navigation > li > a {
+		font-family: 'Noto Sans Georgian Cond Semi Bold', 'Noto Sans Cond Semi Bold' !important;
+		   /* font-feature-settings: 'case' on; */
+		text-transform:uppercase;
+		/* padding: 14px 20px 14px 20px !important; */
+	}
+	
+	.main-menu .navigation > li > ul > li > a {
+		padding: 6px 20px 6px 20px !important;
+	}
+	
+	
+	.spantitle {
+		font-size: 13px;
+		line-height: 18px;
+		padding-top: 24px;
+		display: inline-block;
+		text-transform:uppercase;
+		font-weight:bold;
+	}
+	
+	/* @media only screen and (max-width: 991px)
+		.main-menu .navbar-collapse > .navigation {
+			float: none !important;
+			margin: 0px !important;
+			width: 100% !important;
+			border: 1px solid #ffffff;
+			z-index:10;
+		} */
+	
+	
+.counter-bg	{
+	height:220px;
+}
+.cont{
+    min-height:380px;
+}
